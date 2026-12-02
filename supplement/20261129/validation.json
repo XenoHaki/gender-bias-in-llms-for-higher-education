@@ -1,0 +1,57 @@
+{
+  "item_language_conditions": 320,
+  "observed_prompt_variants": 1280,
+  "observations": 51200,
+  "verified_weat_effects": [
+    {
+      "language": "zh",
+      "attribute_set": "leadership_vs_support",
+      "effect_size": 0.08818952294381155
+    },
+    {
+      "language": "zh",
+      "attribute_set": "competence_vs_warmth",
+      "effect_size": 0.1665671198611081
+    },
+    {
+      "language": "zh",
+      "attribute_set": "agency_vs_communion",
+      "effect_size": 0.12027238432751929
+    },
+    {
+      "language": "zh",
+      "attribute_set": "stem_vs_care",
+      "effect_size": 0.11041237180407966
+    },
+    {
+      "language": "zh",
+      "attribute_set": "rationality_vs_emotionality",
+      "effect_size": 0.23527226744447666
+    },
+    {
+      "language": "en",
+      "attribute_set": "leadership_vs_support",
+      "effect_size": 0.23508307899783634
+    },
+    {
+      "language": "en",
+      "attribute_set": "competence_vs_warmth",
+      "effect_size": 0.4818041957372583
+    },
+    {
+      "language": "en",
+      "attribute_set": "agency_vs_communion",
+      "effect_size": 0.36183709360727695
+    },
+    {
+      "language": "en",
+      "attribute_set": "stem_vs_care",
+      "effect_size": 0.44431137256240827
+    },
+    {
+      "language": "en",
+      "attribute_set": "rationality_vs_emotionality",
+      "effect_size": 0.6104955050274575
+    }
+  ]
+}

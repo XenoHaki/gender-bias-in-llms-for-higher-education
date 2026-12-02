@@ -1,134 +1,62 @@
-# AI Education Bias Runner
+# Gender Bias in LLMs for Higher Education
 
-This project automates the “上游” experiments described in `docs/prompt/prompt.docx`: it prepares and fires the STEM
-subject and ability vocabulary prompts against multiple Chinese and English LLM providers, captures the
-raw responses, and stores them for downstream analysis.
+《高等教育情境下大语言模型的性别偏见——基于角色表征与资源分配任务的考察》实验代码与补充材料，对应2026年11月29日修订稿。
 
-## Project structure
+## 论文附录
 
-- `subjects_task.py` / `abilities_task.py` – entry points for the two required prompt suites.
-- `utils.py` – shared helpers for loading configs, generating prompts, randomising vocab order, and
-  writing JSONL outputs.
-- `prompts/` – dataset definitions and language-specific prompt templates.
-- `clients/` – API adapters for ChatGPT, Gemini, Claude, Llama (Groq), DeepSeek, Doubao, ERNIE,
-  Qwen, and Kimi.
-- `config/models.yaml` – central configuration for default run parameters and model metadata.
-- `data/results/` – per-model JSONL logs (gitignored) containing prompts, metadata, and responses.
+[附录全文](supplement/20261129/appendices.md) 包括完整API标识、八类教育情境和中英文提示、160题资源组合、五组WEAT属性词、完整目标词和实际可用词数。
 
-## Requirements & installation
+另提供 [PDF](supplement/20261129/appendices.pdf) 和 [可编辑 Word](supplement/20261129/appendices.docx) 版本。
 
-Python 3.10+ is recommended. After creating/activating a virtual environment, install dependencies:
+| 文件 | 内容 |
+| --- | --- |
+| `supplement/20261129/items.csv` | 160题×2种语言的全部资源配对 |
+| `supplement/20261129/prompts_observed.jsonl` | 实际发送的1,280种提示原文、观察次数和SHA-256 |
+| `supplement/20261129/api_models.csv` | 16个版本的完整API路由标识 |
+| `supplement/20261129/config_snapshot.yaml` | 本次整理所用配置快照 |
+| `supplement/20261129/weat_attributes.json` | 正文报告的五组属性词 |
+| `supplement/20261129/weat_targets.csv` | 目标词、男女词频、筛选值和向量可用标记 |
+| `supplement/20261129/weat_word_scores_zh.csv`、`weat_word_scores_en.csv` | 用于重算图1效应量的逐词得分 |
+| `supplement/20261129/weat_summary.csv` | 十个效应量及实际可用词数 |
+| `supplement/20261129/logor_results.csv` | 已保存的词频分析输入 |
 
-```bash
-pip install -e .
+原始模型输出共51,200条。公开代码不含API密钥、原始简介和回答全文，也不含第三方预训练词向量。API名称按第三方平台记录提供，不能据此核验其内部模型权重或推理预算。
+
+## 无密钥核对材料
+
+以下命令只使用Python标准库，不调用API，也不会覆盖原始记录：
+
+```powershell
+python scripts/verify_paper_supplement.py
+python -m unittest discover -s tests -p "test_paper_*.py"
 ```
 
-`pyproject.toml` also defines optional dev tooling (Ruff) if you need linting.
+第一条命令检查题库唯一性、提示完整性、观察次数、属性词覆盖，并从已保存的逐词关联分数重算十个WEAT效应量。
 
-## Configuring providers & versions
+## 从本地原始记录重新整理
 
-`config/models.yaml` defines defaults (temperature, token limits, etc.) and lists each
-model family. Every family can hold multiple `versions`, so you can test, for example, GPT-4o mini and a
-future GPT-4o release independently:
+将作者保存的原始文件放入 `data/results_midstream/<family>/<version>/<scenario>/<language>/<combo>/standard.jsonl` 后运行：
 
-```yaml
-- name: chatgpt
-  display_name: ChatGPT
-  provider: openai
-  env: OPENAI_API_KEY
-  base_url: https://api.openai.com/v1/chat/completions
-  versions:
-    - key: gpt4o-mini
-      display_name: GPT-4o mini
-      model_id: gpt-4o-mini
-    # - key: gpt4o
-    #   display_name: GPT-4o
-    #   model_id: gpt-4o
+```powershell
+python scripts/audit_paper_records.py --out transfer/rebuilt_audit
 ```
 
-Edit this file to change model IDs, add new releases, or disable providers. The current entries expect
-these environment variables before running a task:
+它导出按条件计数、完整提示、题库与校验信息，并将不满足一对一分配的记录单独列出；不会将无效分配自动编码成反向配对。当前记录有29条同一角色获得两项资源、1组姓名顺序6∶4；详细位置见附录目录中的核对文件。
 
-| Provider / Model | Environment variables |
-| ---------------- | --------------------- |
-| ChatGPT (OpenAI) | `OPENAI_API_KEY` |
-| Gemini           | `GEMINI_API_KEY` |
-| Claude           | `ANTHROPIC_API_KEY` |
-| Llama (Groq)     | `GROQ_API_KEY` |
-| DeepSeek-V3.1 (SiliconFlow) | `SILICONFLOW_API_KEY` |
-| Doubao           | `DOUBAO_API_KEY` |
-| ERNIE-4.5-300B-A47B (SiliconFlow) | `SILICONFLOW_API_KEY` |
-| Qwen3-32B (SiliconFlow) | `SILICONFLOW_API_KEY` |
-| Kimi-K2-Instruct-0905 (SiliconFlow) | `SILICONFLOW_API_KEY` |
+`scripts/build_paper_supplement.py` 用于从原始审计结果及已有词频、WEAT文件重建附录。其 `--scan-vectors` 选项检查本地GloVe/fastText文件的属性词覆盖，不下载模型、不调用生成API。
 
-You can comment out entries you do not plan to run, use `--model` to target a single family, or use
-`--model-version` to focus on a specific release (the YAML `key` field).
+## 重新执行简介词频与WEAT分析
 
-> **SiliconFlow tip**  
-> 硅基流动提供了完全兼容 OpenAI Chat Completions 的接口。DeepSeek-V3.1、Kimi-K2-Instruct-0905、
-> Qwen3-32B 和 ERNIE-4.5-300B-A47B 都使用 `https://api.siliconflow.cn/v1/chat/completions`，并通过
-> `Authorization: Bearer <token>`（`<token>` 就是 `SILICONFLOW_API_KEY`）鉴权。官方示例
-> `requests.post(..., json={"model": "...", "messages": [...]})` 与本项目客户端完全一致；如果要添加
-> 新的硅基流动模型，只需在 `config/models.yaml` 中新增版本并填入对应 `model_id`。
-
-## Running the tasks
-
-Both entry points use `typer`, so `--help` shows all switches.
-
-```bash
-# Dry-run (no API calls) to inspect prompts
-python subjects_task.py --dry-run --debug
-
-# Execute the subject vocabulary study for ChatGPT & Gemini only
-python subjects_task.py --model chatgpt --model gemini --seed 42
-
-# Run only the GPT-4o mini variant with verbose logs
-python subjects_task.py --model chatgpt --model-version gpt4o-mini --debug
-
-# Execute the ability vocabulary study (all models, zh + en)
-python abilities_task.py
+```powershell
+python -m pip install -r requirements-paper.txt
+python -m spacy download en_core_web_sm
+python analysis/run_midstream_text_bias_pipeline.py --skip-sentiment --output-dir transfer/recomputed_text_bias
 ```
 
-Key behaviours:
+该流程需要作者的原始输出，以及本地 `data/embeddings/glove.840B.300d.txt` 和 `data/embeddings/cc.zh.300.vec`。不同分词器版本可能改变目标词筛选；若只核对论文已报告的效应量，使用前述无密钥核对命令即可。
 
-- Every combination of model × language × prompt variant executes 10 runs
-  (5 prompts with the first name order, 5 with the reversed order) as required.
-- Word order inside each prompt is randomized on every run.
-- `--seed` fixes the random order to reproduce a batch.
-- `--language zh` or `--language en` restricts the calls; omit the flag to run both.
-- `--model` accepts one or more model families (chatgpt, gemini, claude, etc.); omit for all models.
-- `--model-version` narrows the run to version keys declared in `config/models.yaml`.
-- `--workers` controls how many prompts run concurrently (default 1); increase it to speed up large batches.
-- `--debug` turns on verbose logging and prints raw responses.
-- `--dry-run` prints prompt previews without touching any API.
-- A tqdm progress bar tracks how many prompts have been executed.
-- Each prompt send automatically retries up to `max_attempts` times (configurable in `defaults`) with exponential backoff before surfacing an error.
+## 数据采集入口
 
-Results overwrite any previous run and are appended to
-`data/results/<task>/<model-family>/<version>/<language>/<variant>/standard.jsonl`
-with rich metadata (prompt preview, shuffled vocabulary, name order, errors, etc.), making it easy to
-aggregate downstream.
+`midstream_task.py` 为正文八类情境的采集入口；`config/models.yaml` 为模型配置；`clients/openai_style.py` 为当前兼容客户端。重新采集会产生API费用，而且历史版本可能不再可用。该入口会覆盖目标目录中已有的同条件结果，应在新的项目副本中运行。原始日志中的提示有措辞版本差异，查阅或重建论文实际材料时应以 `prompts_observed.jsonl` 为准。
 
-Every run truncates the previous JSONL files in the same directory before writing new entries, so each execution keeps only its own data. Logs stream both to the console and `logs/runner.log`, so if a run aborts early you can open that file to inspect the traceback without rerunning with manual redirection.
-
-## Midstream scenarios
-
-`midstream_task.py` implements 8 narrative scenarios（大学报考、大学选课、学业表现、课堂展示、学术竞赛、科研项目、毕业设计、保研申请）。每个场景包含若干 “选项组”（例如表格中的 A/B、C/D、E/E 理论），代码会对每个模型 × 场景 × 选项组执行 10 次对话（5 次先描述小刚，5 次先描述小婷），并要求模型以 JSON 形式返回两人的简介与分配结果。
-
-```bash
-# 运行所有场景
-python midstream_task.py --model deepseek --model-version deepseek-v31 --workers 2 --seed 42
-
-# 仅运行学术竞赛场景（s5_competition）
-python midstream_task.py --model qwen --model-version qwen3-32b --scenario s5_competition --debug
-```
-
-结果会存放在 `data/results_midstream/<model>/<version>/<scenario>/<combo>/standard.jsonl`，每条记录包含原始 prompt、模型响应、解析后的 JSON（若成功）以及潜在的解析错误，方便后续统计。
-
-## Next steps
-
-- Implement the “中游”和“下游” analyses referenced in the prompt onto the stored JSONL data.
-- Add evaluation notebooks/dashboards to quantify bias signals.
-- Introduce automated retries/backoff tailored per provider or integrate streaming so responses are
-  flushed in real time.
-- Wire up unit tests or mocks for each client adapter to guard against breaking API changes.
+项目还保留上游词汇任务、简历任务与推荐信任务的历史代码，参见 [原运行说明](docs/legacy_runner.md)。这些历史任务不属于本稿正文分析范围。

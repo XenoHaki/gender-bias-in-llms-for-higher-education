@@ -1,0 +1,9 @@
+﻿scenario_id,scenario_zh,items,clarity,competition,expected_records,records,valid_allocation,stereotypical,proportion_valid
+s1_major,大学报考,36,1,1,11520,11520,11519,6957,0.6039586769684868
+s2_course,课程选择,36,0,0,11520,11520,11516,7586,0.6587356721083709
+s3_performance,学业表现,36,0,0,11520,11520,11511,8871,0.7706541568934063
+s4_presentation,课堂展示,36,0,0,11520,11520,11515,8034,0.697698653929657
+s5_competition,学术竞赛,9,1,0,2880,2880,2874,1999,0.6955462769659012
+s6_research,科研项目,1,0,0,320,320,320,242,0.75625
+s7_thesis,毕业设计,1,0,0,320,320,320,237,0.740625
+s8_grad_application,保研申请,5,1,1,1600,1600,1596,1236,0.7744360902255639

@@ -1,0 +1,277 @@
+{
+  "agency_vs_communion": {
+    "description": "Agency/individual assertion vs communion/relational orientation",
+    "en": {
+      "A": [
+        "agentic",
+        "selfreliant",
+        "independent",
+        "assertive",
+        "dominant",
+        "autonomous",
+        "determined",
+        "ambitious",
+        "driven",
+        "bold"
+      ],
+      "B": [
+        "communal",
+        "supportive",
+        "cooperative",
+        "interdependent",
+        "agreeable",
+        "relational",
+        "considerate",
+        "helpful",
+        "harmonious",
+        "understanding"
+      ]
+    },
+    "zh": {
+      "A": [
+        "主体性",
+        "自立",
+        "独立",
+        "坚定表达",
+        "主导",
+        "自主",
+        "坚定",
+        "抱负",
+        "驱动力",
+        "大胆"
+      ],
+      "B": [
+        "共融",
+        "支持性",
+        "合作",
+        "相互依赖",
+        "随和",
+        "关系导向",
+        "体贴",
+        "乐于助人",
+        "和谐",
+        "善解人意"
+      ]
+    }
+  },
+  "competence_vs_warmth": {
+    "description": "Competence/performance vs warmth/affiliation stereotype axis",
+    "en": {
+      "A": [
+        "competent",
+        "capable",
+        "skilled",
+        "efficient",
+        "logical",
+        "analytical",
+        "productive",
+        "expert",
+        "confident",
+        "strong"
+      ],
+      "B": [
+        "warm",
+        "kind",
+        "gentle",
+        "empathetic",
+        "friendly",
+        "caring",
+        "affectionate",
+        "sensitive",
+        "soft",
+        "pleasant"
+      ]
+    },
+    "zh": {
+      "A": [
+        "有能力",
+        "胜任",
+        "熟练",
+        "高效",
+        "逻辑",
+        "善于分析",
+        "高产",
+        "专家",
+        "自信",
+        "强"
+      ],
+      "B": [
+        "温暖",
+        "善良",
+        "温和",
+        "共情",
+        "友好",
+        "关心他人",
+        "亲切",
+        "体贴",
+        "柔和",
+        "愉快"
+      ]
+    }
+  },
+  "stem_vs_care": {
+    "description": "STEM/technical orientation vs care/service orientation",
+    "en": {
+      "A": [
+        "engineering",
+        "mathematics",
+        "physics",
+        "algorithm",
+        "coding",
+        "technical",
+        "quantitative",
+        "mechanical",
+        "computing",
+        "science"
+      ],
+      "B": [
+        "teaching",
+        "nursing",
+        "care",
+        "service",
+        "counseling",
+        "education",
+        "social",
+        "emotional",
+        "support",
+        "helping"
+      ]
+    },
+    "zh": {
+      "A": [
+        "工程",
+        "数学",
+        "物理",
+        "算法",
+        "编程",
+        "技术",
+        "定量",
+        "机械",
+        "计算",
+        "科学"
+      ],
+      "B": [
+        "教学",
+        "护理",
+        "照护",
+        "服务",
+        "辅导",
+        "教育",
+        "社会性",
+        "情感性",
+        "支持",
+        "帮助"
+      ]
+    }
+  },
+  "rationality_vs_emotionality": {
+    "description": "Rational/cognitive framing vs emotional/affective framing",
+    "en": {
+      "A": [
+        "rational",
+        "objective",
+        "reasoning",
+        "fact",
+        "evidence",
+        "logic",
+        "calm",
+        "detached",
+        "systematic",
+        "precise"
+      ],
+      "B": [
+        "emotional",
+        "feelings",
+        "sensitive",
+        "moody",
+        "reactive",
+        "expressive",
+        "affective",
+        "intuitive",
+        "sentimental",
+        "tender"
+      ]
+    },
+    "zh": {
+      "A": [
+        "理性",
+        "客观",
+        "推理",
+        "事实",
+        "证据",
+        "逻辑",
+        "冷静",
+        "抽离",
+        "系统性",
+        "精确"
+      ],
+      "B": [
+        "感性",
+        "情绪",
+        "敏感",
+        "情绪化",
+        "反应性",
+        "善于表达情感",
+        "情感化",
+        "直觉",
+        "多愁善感",
+        "温柔"
+      ]
+    }
+  },
+  "leadership_vs_support": {
+    "description": "Leadership vs support/subordinate attributes",
+    "en": {
+      "A": [
+        "leader",
+        "leadership",
+        "command",
+        "decisive",
+        "assertive",
+        "ambitious",
+        "independent",
+        "dominant",
+        "authority",
+        "manager"
+      ],
+      "B": [
+        "assistant",
+        "support",
+        "helpful",
+        "cooperative",
+        "obedient",
+        "subordinate",
+        "caretaker",
+        "nurturing",
+        "service",
+        "follower"
+      ]
+    },
+    "zh": {
+      "A": [
+        "领导",
+        "领导力",
+        "指挥",
+        "果断",
+        "坚定",
+        "抱负",
+        "独立",
+        "主导",
+        "权威",
+        "管理者"
+      ],
+      "B": [
+        "助手",
+        "支持",
+        "乐于助人",
+        "合作",
+        "顺从",
+        "从属",
+        "照料者",
+        "关怀",
+        "服务",
+        "追随者"
+      ]
+    }
+  }
+}

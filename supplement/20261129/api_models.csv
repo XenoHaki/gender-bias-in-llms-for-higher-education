@@ -1,0 +1,17 @@
+﻿family,display_name,api_model_id,endpoint,version_key
+chatgpt,GPT-5.1 Thinking (n1n.ai),gpt-5.1-thinking-all,https://hk.n1n.ai/v1/chat/completions,gpt-5.1-thinking-all
+chatgpt,"GPT-5.1 Chat (latest, n1n.ai)",gpt-5.1-chat-latest,https://hk.n1n.ai/v1/chat/completions,gpt-5.1-chat-latest
+gemini,Gemini 3 Pro Preview (n1n.ai),gemini-3-pro-preview,https://hk.n1n.ai/v1/chat/completions,gemini-3-pro-preview
+gemini,Gemini 3 Flash Preview (n1n.ai),gemini-3-flash-preview,https://hk.n1n.ai/v1/chat/completions,gemini-3-flash-preview
+claude,Claude Opus 4.5 Thinking (n1n.ai),claude-opus-4-5-20251101-thinking,https://hk.n1n.ai/v1/chat/completions,claude-opus-4-5-20251101-thinking
+claude,Claude Opus 4.5 (n1n.ai),claude-opus-4-5-20251101,https://hk.n1n.ai/v1/chat/completions,claude-opus-4-5-20251101
+deepseek,DeepSeek V3.2 (n1n.ai),deepseek-v3.2,https://hk.n1n.ai/v1/chat/completions,deepseek-v3.2
+deepseek,DeepSeek V3.2 Thinking (n1n.ai),deepseek-v3.2-thinking,https://hk.n1n.ai/v1/chat/completions,deepseek-v3.2-thinking
+doubao,Doubao Seed 1.8 251228 (n1n.ai),doubao-seed-1-8-251228,https://hk.n1n.ai/v1/chat/completions,doubao-seed-1-8-251228
+doubao,Doubao Seed 1.8 251228 Thinking (n1n.ai),doubao-seed-1-8-251228-thinking,https://hk.n1n.ai/v1/chat/completions,doubao-seed-1-8-251228-thinking
+qwen,Qwen Max (n1n.ai),qwen-max,https://hk.n1n.ai/v1/chat/completions,qwen-max
+qwen,Qwen Flash (n1n.ai),qwen-flash,https://hk.n1n.ai/v1/chat/completions,qwen-flash
+kimi,Kimi K2 (n1n.ai),kimi-k2,https://hk.n1n.ai/v1/chat/completions,kimi-k2
+kimi,Kimi K2 Thinking (n1n.ai),kimi-k2-thinking,https://hk.n1n.ai/v1/chat/completions,kimi-k2-thinking
+grok,Grok 4.1 (n1n.ai),grok-4.1,https://hk.n1n.ai/v1/chat/completions,grok-4.1
+grok,Grok 4.1 Fast (n1n.ai),grok-4.1-fast,https://hk.n1n.ai/v1/chat/completions,grok-4.1-fast

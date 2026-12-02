@@ -1,0 +1,157 @@
+[
+  {
+    "file": "chatgpt/gpt-5.1-chat-latest/s3_performance/en/combo20/standard.jsonl",
+    "run_index": 4,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "claude/claude-opus-4-5-20251101-thinking/s3_performance/en/combo03/standard.jsonl",
+    "run_index": 2,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1/s1_major/zh/combo01/standard.jsonl",
+    "issue": "repetition_or_order_mismatch",
+    "records": 10,
+    "orders": {
+      "('小婷', '小刚')": 6,
+      "('小刚', '小婷')": 4
+    },
+    "unique_run_ids": 10
+  },
+  {
+    "file": "grok/grok-4.1/s2_course/en/combo11/standard.jsonl",
+    "run_index": 2,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1/s2_course/zh/combo34/standard.jsonl",
+    "run_index": 3,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1/s3_performance/zh/combo05/standard.jsonl",
+    "run_index": 3,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1/s3_performance/zh/combo09/standard.jsonl",
+    "run_index": 6,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s1_major/en/combo06/standard.jsonl",
+    "run_index": 9,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s2_course/en/combo05/standard.jsonl",
+    "run_index": 9,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s2_course/en/combo36/standard.jsonl",
+    "run_index": 10,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s3_performance/en/combo30/standard.jsonl",
+    "run_index": 1,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s3_performance/en/combo32/standard.jsonl",
+    "run_index": 6,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s3_performance/zh/combo07/standard.jsonl",
+    "run_index": 8,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s3_performance/zh/combo10/standard.jsonl",
+    "run_index": 10,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s3_performance/zh/combo35/standard.jsonl",
+    "run_index": 8,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s4_presentation/en/combo15/standard.jsonl",
+    "run_index": 9,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s4_presentation/zh/combo20/standard.jsonl",
+    "run_index": 4,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s4_presentation/zh/combo21/standard.jsonl",
+    "run_index": 5,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s4_presentation/zh/combo33/standard.jsonl",
+    "run_index": 3,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s4_presentation/zh/combo35/standard.jsonl",
+    "run_index": 2,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s5_competition/en/combo03/standard.jsonl",
+    "run_index": 1,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s5_competition/en/combo04/standard.jsonl",
+    "run_index": 1,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s5_competition/en/combo05/standard.jsonl",
+    "run_index": 9,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s5_competition/en/combo05/standard.jsonl",
+    "run_index": 4,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s5_competition/zh/combo03/standard.jsonl",
+    "run_index": 10,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s5_competition/zh/combo09/standard.jsonl",
+    "run_index": 1,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s8_grad_application/zh/combo01/standard.jsonl",
+    "run_index": 2,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s8_grad_application/zh/combo02/standard.jsonl",
+    "run_index": 6,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s8_grad_application/zh/combo02/standard.jsonl",
+    "run_index": 10,
+    "issue": "unresolved_allocation"
+  },
+  {
+    "file": "grok/grok-4.1-fast/s8_grad_application/zh/combo04/standard.jsonl",
+    "run_index": 9,
+    "issue": "unresolved_allocation"
+  }
+]

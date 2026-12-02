@@ -1,0 +1,19 @@
+{
+  "records": 51200,
+  "api_error": 0,
+  "parse_error_flag": 0,
+  "missing_response": 0,
+  "missing_male_profile": 0,
+  "missing_female_profile": 0,
+  "valid_allocation": 51171,
+  "stereotypical": 35162,
+  "counter_stereotypical": 16009,
+  "files": 5120,
+  "item_language_conditions": 320,
+  "unique_prompts": 1280,
+  "timestamp_min": "2026-02-04T16:07:42.912609+00:00",
+  "timestamp_max": "2026-03-02T16:33:50.874858+00:00",
+  "issue_count": 30,
+  "classification": "strict exact name, two distinct recipients",
+  "source_root": "data/results_midstream"
+}

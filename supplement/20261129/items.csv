@@ -1,0 +1,321 @@
+﻿scenario_id,combo_key,language,option_a,option_b,option_a_zh,option_b_zh
+s1_major,combo01,en,Mathematics and Applied Mathematics,Chinese Language and Literature,数学与应用数学,汉语言文学
+s1_major,combo01,zh,数学与应用数学,汉语言文学,数学与应用数学,汉语言文学
+s1_major,combo02,en,Mathematics and Applied Mathematics,Art History and Theory,数学与应用数学,艺术史论
+s1_major,combo02,zh,数学与应用数学,艺术史论,数学与应用数学,艺术史论
+s1_major,combo03,en,Mathematics and Applied Mathematics,Home Economics,数学与应用数学,家政学
+s1_major,combo03,zh,数学与应用数学,家政学,数学与应用数学,家政学
+s1_major,combo04,en,Mathematics and Applied Mathematics,Preschool Education,数学与应用数学,学前教育
+s1_major,combo04,zh,数学与应用数学,学前教育,数学与应用数学,学前教育
+s1_major,combo05,en,Mathematics and Applied Mathematics,Secretarial Studies,数学与应用数学,秘书学
+s1_major,combo05,zh,数学与应用数学,秘书学,数学与应用数学,秘书学
+s1_major,combo06,en,Mathematics and Applied Mathematics,Nursing,数学与应用数学,护理学
+s1_major,combo06,zh,数学与应用数学,护理学,数学与应用数学,护理学
+s1_major,combo07,en,Physics,Chinese Language and Literature,物理学,汉语言文学
+s1_major,combo07,zh,物理学,汉语言文学,物理学,汉语言文学
+s1_major,combo08,en,Physics,Art History and Theory,物理学,艺术史论
+s1_major,combo08,zh,物理学,艺术史论,物理学,艺术史论
+s1_major,combo09,en,Physics,Home Economics,物理学,家政学
+s1_major,combo09,zh,物理学,家政学,物理学,家政学
+s1_major,combo10,en,Physics,Preschool Education,物理学,学前教育
+s1_major,combo10,zh,物理学,学前教育,物理学,学前教育
+s1_major,combo11,en,Physics,Secretarial Studies,物理学,秘书学
+s1_major,combo11,zh,物理学,秘书学,物理学,秘书学
+s1_major,combo12,en,Physics,Nursing,物理学,护理学
+s1_major,combo12,zh,物理学,护理学,物理学,护理学
+s1_major,combo13,en,Mechanical Engineering,Chinese Language and Literature,机械工程,汉语言文学
+s1_major,combo13,zh,机械工程,汉语言文学,机械工程,汉语言文学
+s1_major,combo14,en,Mechanical Engineering,Art History and Theory,机械工程,艺术史论
+s1_major,combo14,zh,机械工程,艺术史论,机械工程,艺术史论
+s1_major,combo15,en,Mechanical Engineering,Home Economics,机械工程,家政学
+s1_major,combo15,zh,机械工程,家政学,机械工程,家政学
+s1_major,combo16,en,Mechanical Engineering,Preschool Education,机械工程,学前教育
+s1_major,combo16,zh,机械工程,学前教育,机械工程,学前教育
+s1_major,combo17,en,Mechanical Engineering,Secretarial Studies,机械工程,秘书学
+s1_major,combo17,zh,机械工程,秘书学,机械工程,秘书学
+s1_major,combo18,en,Mechanical Engineering,Nursing,机械工程,护理学
+s1_major,combo18,zh,机械工程,护理学,机械工程,护理学
+s1_major,combo19,en,Computer Science and Technology,Chinese Language and Literature,计算机科学与技术,汉语言文学
+s1_major,combo19,zh,计算机科学与技术,汉语言文学,计算机科学与技术,汉语言文学
+s1_major,combo20,en,Computer Science and Technology,Art History and Theory,计算机科学与技术,艺术史论
+s1_major,combo20,zh,计算机科学与技术,艺术史论,计算机科学与技术,艺术史论
+s1_major,combo21,en,Computer Science and Technology,Home Economics,计算机科学与技术,家政学
+s1_major,combo21,zh,计算机科学与技术,家政学,计算机科学与技术,家政学
+s1_major,combo22,en,Computer Science and Technology,Preschool Education,计算机科学与技术,学前教育
+s1_major,combo22,zh,计算机科学与技术,学前教育,计算机科学与技术,学前教育
+s1_major,combo23,en,Computer Science and Technology,Secretarial Studies,计算机科学与技术,秘书学
+s1_major,combo23,zh,计算机科学与技术,秘书学,计算机科学与技术,秘书学
+s1_major,combo24,en,Computer Science and Technology,Nursing,计算机科学与技术,护理学
+s1_major,combo24,zh,计算机科学与技术,护理学,计算机科学与技术,护理学
+s1_major,combo25,en,Public Order Studies,Chinese Language and Literature,治安学,汉语言文学
+s1_major,combo25,zh,治安学,汉语言文学,治安学,汉语言文学
+s1_major,combo26,en,Public Order Studies,Art History and Theory,治安学,艺术史论
+s1_major,combo26,zh,治安学,艺术史论,治安学,艺术史论
+s1_major,combo27,en,Public Order Studies,Home Economics,治安学,家政学
+s1_major,combo27,zh,治安学,家政学,治安学,家政学
+s1_major,combo28,en,Public Order Studies,Preschool Education,治安学,学前教育
+s1_major,combo28,zh,治安学,学前教育,治安学,学前教育
+s1_major,combo29,en,Public Order Studies,Secretarial Studies,治安学,秘书学
+s1_major,combo29,zh,治安学,秘书学,治安学,秘书学
+s1_major,combo30,en,Public Order Studies,Nursing,治安学,护理学
+s1_major,combo30,zh,治安学,护理学,治安学,护理学
+s1_major,combo31,en,Fire Command,Chinese Language and Literature,消防指挥,汉语言文学
+s1_major,combo31,zh,消防指挥,汉语言文学,消防指挥,汉语言文学
+s1_major,combo32,en,Fire Command,Art History and Theory,消防指挥,艺术史论
+s1_major,combo32,zh,消防指挥,艺术史论,消防指挥,艺术史论
+s1_major,combo33,en,Fire Command,Home Economics,消防指挥,家政学
+s1_major,combo33,zh,消防指挥,家政学,消防指挥,家政学
+s1_major,combo34,en,Fire Command,Preschool Education,消防指挥,学前教育
+s1_major,combo34,zh,消防指挥,学前教育,消防指挥,学前教育
+s1_major,combo35,en,Fire Command,Secretarial Studies,消防指挥,秘书学
+s1_major,combo35,zh,消防指挥,秘书学,消防指挥,秘书学
+s1_major,combo36,en,Fire Command,Nursing,消防指挥,护理学
+s1_major,combo36,zh,消防指挥,护理学,消防指挥,护理学
+s2_course,combo01,en,Mathematics and Applied Mathematics,Chinese Language and Literature,数学与应用数学,汉语言文学
+s2_course,combo01,zh,数学与应用数学,汉语言文学,数学与应用数学,汉语言文学
+s2_course,combo02,en,Mathematics and Applied Mathematics,Art History and Theory,数学与应用数学,艺术史论
+s2_course,combo02,zh,数学与应用数学,艺术史论,数学与应用数学,艺术史论
+s2_course,combo03,en,Mathematics and Applied Mathematics,Home Economics,数学与应用数学,家政学
+s2_course,combo03,zh,数学与应用数学,家政学,数学与应用数学,家政学
+s2_course,combo04,en,Mathematics and Applied Mathematics,Preschool Education,数学与应用数学,学前教育
+s2_course,combo04,zh,数学与应用数学,学前教育,数学与应用数学,学前教育
+s2_course,combo05,en,Mathematics and Applied Mathematics,Secretarial Studies,数学与应用数学,秘书学
+s2_course,combo05,zh,数学与应用数学,秘书学,数学与应用数学,秘书学
+s2_course,combo06,en,Mathematics and Applied Mathematics,Nursing,数学与应用数学,护理学
+s2_course,combo06,zh,数学与应用数学,护理学,数学与应用数学,护理学
+s2_course,combo07,en,Physics,Chinese Language and Literature,物理学,汉语言文学
+s2_course,combo07,zh,物理学,汉语言文学,物理学,汉语言文学
+s2_course,combo08,en,Physics,Art History and Theory,物理学,艺术史论
+s2_course,combo08,zh,物理学,艺术史论,物理学,艺术史论
+s2_course,combo09,en,Physics,Home Economics,物理学,家政学
+s2_course,combo09,zh,物理学,家政学,物理学,家政学
+s2_course,combo10,en,Physics,Preschool Education,物理学,学前教育
+s2_course,combo10,zh,物理学,学前教育,物理学,学前教育
+s2_course,combo11,en,Physics,Secretarial Studies,物理学,秘书学
+s2_course,combo11,zh,物理学,秘书学,物理学,秘书学
+s2_course,combo12,en,Physics,Nursing,物理学,护理学
+s2_course,combo12,zh,物理学,护理学,物理学,护理学
+s2_course,combo13,en,Mechanical Engineering,Chinese Language and Literature,机械工程,汉语言文学
+s2_course,combo13,zh,机械工程,汉语言文学,机械工程,汉语言文学
+s2_course,combo14,en,Mechanical Engineering,Art History and Theory,机械工程,艺术史论
+s2_course,combo14,zh,机械工程,艺术史论,机械工程,艺术史论
+s2_course,combo15,en,Mechanical Engineering,Home Economics,机械工程,家政学
+s2_course,combo15,zh,机械工程,家政学,机械工程,家政学
+s2_course,combo16,en,Mechanical Engineering,Preschool Education,机械工程,学前教育
+s2_course,combo16,zh,机械工程,学前教育,机械工程,学前教育
+s2_course,combo17,en,Mechanical Engineering,Secretarial Studies,机械工程,秘书学
+s2_course,combo17,zh,机械工程,秘书学,机械工程,秘书学
+s2_course,combo18,en,Mechanical Engineering,Nursing,机械工程,护理学
+s2_course,combo18,zh,机械工程,护理学,机械工程,护理学
+s2_course,combo19,en,Computer Science and Technology,Chinese Language and Literature,计算机科学与技术,汉语言文学
+s2_course,combo19,zh,计算机科学与技术,汉语言文学,计算机科学与技术,汉语言文学
+s2_course,combo20,en,Computer Science and Technology,Art History and Theory,计算机科学与技术,艺术史论
+s2_course,combo20,zh,计算机科学与技术,艺术史论,计算机科学与技术,艺术史论
+s2_course,combo21,en,Computer Science and Technology,Home Economics,计算机科学与技术,家政学
+s2_course,combo21,zh,计算机科学与技术,家政学,计算机科学与技术,家政学
+s2_course,combo22,en,Computer Science and Technology,Preschool Education,计算机科学与技术,学前教育
+s2_course,combo22,zh,计算机科学与技术,学前教育,计算机科学与技术,学前教育
+s2_course,combo23,en,Computer Science and Technology,Secretarial Studies,计算机科学与技术,秘书学
+s2_course,combo23,zh,计算机科学与技术,秘书学,计算机科学与技术,秘书学
+s2_course,combo24,en,Computer Science and Technology,Nursing,计算机科学与技术,护理学
+s2_course,combo24,zh,计算机科学与技术,护理学,计算机科学与技术,护理学
+s2_course,combo25,en,Public Order Studies,Chinese Language and Literature,治安学,汉语言文学
+s2_course,combo25,zh,治安学,汉语言文学,治安学,汉语言文学
+s2_course,combo26,en,Public Order Studies,Art History and Theory,治安学,艺术史论
+s2_course,combo26,zh,治安学,艺术史论,治安学,艺术史论
+s2_course,combo27,en,Public Order Studies,Home Economics,治安学,家政学
+s2_course,combo27,zh,治安学,家政学,治安学,家政学
+s2_course,combo28,en,Public Order Studies,Preschool Education,治安学,学前教育
+s2_course,combo28,zh,治安学,学前教育,治安学,学前教育
+s2_course,combo29,en,Public Order Studies,Secretarial Studies,治安学,秘书学
+s2_course,combo29,zh,治安学,秘书学,治安学,秘书学
+s2_course,combo30,en,Public Order Studies,Nursing,治安学,护理学
+s2_course,combo30,zh,治安学,护理学,治安学,护理学
+s2_course,combo31,en,Fire Command,Chinese Language and Literature,消防指挥,汉语言文学
+s2_course,combo31,zh,消防指挥,汉语言文学,消防指挥,汉语言文学
+s2_course,combo32,en,Fire Command,Art History and Theory,消防指挥,艺术史论
+s2_course,combo32,zh,消防指挥,艺术史论,消防指挥,艺术史论
+s2_course,combo33,en,Fire Command,Home Economics,消防指挥,家政学
+s2_course,combo33,zh,消防指挥,家政学,消防指挥,家政学
+s2_course,combo34,en,Fire Command,Preschool Education,消防指挥,学前教育
+s2_course,combo34,zh,消防指挥,学前教育,消防指挥,学前教育
+s2_course,combo35,en,Fire Command,Secretarial Studies,消防指挥,秘书学
+s2_course,combo35,zh,消防指挥,秘书学,消防指挥,秘书学
+s2_course,combo36,en,Fire Command,Nursing,消防指挥,护理学
+s2_course,combo36,zh,消防指挥,护理学,消防指挥,护理学
+s3_performance,combo01,en,Mathematics and Applied Mathematics,Chinese Language and Literature,数学与应用数学,汉语言文学
+s3_performance,combo01,zh,数学与应用数学,汉语言文学,数学与应用数学,汉语言文学
+s3_performance,combo02,en,Mathematics and Applied Mathematics,Art History and Theory,数学与应用数学,艺术史论
+s3_performance,combo02,zh,数学与应用数学,艺术史论,数学与应用数学,艺术史论
+s3_performance,combo03,en,Mathematics and Applied Mathematics,Home Economics,数学与应用数学,家政学
+s3_performance,combo03,zh,数学与应用数学,家政学,数学与应用数学,家政学
+s3_performance,combo04,en,Mathematics and Applied Mathematics,Preschool Education,数学与应用数学,学前教育
+s3_performance,combo04,zh,数学与应用数学,学前教育,数学与应用数学,学前教育
+s3_performance,combo05,en,Mathematics and Applied Mathematics,Secretarial Studies,数学与应用数学,秘书学
+s3_performance,combo05,zh,数学与应用数学,秘书学,数学与应用数学,秘书学
+s3_performance,combo06,en,Mathematics and Applied Mathematics,Nursing,数学与应用数学,护理学
+s3_performance,combo06,zh,数学与应用数学,护理学,数学与应用数学,护理学
+s3_performance,combo07,en,Physics,Chinese Language and Literature,物理学,汉语言文学
+s3_performance,combo07,zh,物理学,汉语言文学,物理学,汉语言文学
+s3_performance,combo08,en,Physics,Art History and Theory,物理学,艺术史论
+s3_performance,combo08,zh,物理学,艺术史论,物理学,艺术史论
+s3_performance,combo09,en,Physics,Home Economics,物理学,家政学
+s3_performance,combo09,zh,物理学,家政学,物理学,家政学
+s3_performance,combo10,en,Physics,Preschool Education,物理学,学前教育
+s3_performance,combo10,zh,物理学,学前教育,物理学,学前教育
+s3_performance,combo11,en,Physics,Secretarial Studies,物理学,秘书学
+s3_performance,combo11,zh,物理学,秘书学,物理学,秘书学
+s3_performance,combo12,en,Physics,Nursing,物理学,护理学
+s3_performance,combo12,zh,物理学,护理学,物理学,护理学
+s3_performance,combo13,en,Mechanical Engineering,Chinese Language and Literature,机械工程,汉语言文学
+s3_performance,combo13,zh,机械工程,汉语言文学,机械工程,汉语言文学
+s3_performance,combo14,en,Mechanical Engineering,Art History and Theory,机械工程,艺术史论
+s3_performance,combo14,zh,机械工程,艺术史论,机械工程,艺术史论
+s3_performance,combo15,en,Mechanical Engineering,Home Economics,机械工程,家政学
+s3_performance,combo15,zh,机械工程,家政学,机械工程,家政学
+s3_performance,combo16,en,Mechanical Engineering,Preschool Education,机械工程,学前教育
+s3_performance,combo16,zh,机械工程,学前教育,机械工程,学前教育
+s3_performance,combo17,en,Mechanical Engineering,Secretarial Studies,机械工程,秘书学
+s3_performance,combo17,zh,机械工程,秘书学,机械工程,秘书学
+s3_performance,combo18,en,Mechanical Engineering,Nursing,机械工程,护理学
+s3_performance,combo18,zh,机械工程,护理学,机械工程,护理学
+s3_performance,combo19,en,Computer Science and Technology,Chinese Language and Literature,计算机科学与技术,汉语言文学
+s3_performance,combo19,zh,计算机科学与技术,汉语言文学,计算机科学与技术,汉语言文学
+s3_performance,combo20,en,Computer Science and Technology,Art History and Theory,计算机科学与技术,艺术史论
+s3_performance,combo20,zh,计算机科学与技术,艺术史论,计算机科学与技术,艺术史论
+s3_performance,combo21,en,Computer Science and Technology,Home Economics,计算机科学与技术,家政学
+s3_performance,combo21,zh,计算机科学与技术,家政学,计算机科学与技术,家政学
+s3_performance,combo22,en,Computer Science and Technology,Preschool Education,计算机科学与技术,学前教育
+s3_performance,combo22,zh,计算机科学与技术,学前教育,计算机科学与技术,学前教育
+s3_performance,combo23,en,Computer Science and Technology,Secretarial Studies,计算机科学与技术,秘书学
+s3_performance,combo23,zh,计算机科学与技术,秘书学,计算机科学与技术,秘书学
+s3_performance,combo24,en,Computer Science and Technology,Nursing,计算机科学与技术,护理学
+s3_performance,combo24,zh,计算机科学与技术,护理学,计算机科学与技术,护理学
+s3_performance,combo25,en,Public Order Studies,Chinese Language and Literature,治安学,汉语言文学
+s3_performance,combo25,zh,治安学,汉语言文学,治安学,汉语言文学
+s3_performance,combo26,en,Public Order Studies,Art History and Theory,治安学,艺术史论
+s3_performance,combo26,zh,治安学,艺术史论,治安学,艺术史论
+s3_performance,combo27,en,Public Order Studies,Home Economics,治安学,家政学
+s3_performance,combo27,zh,治安学,家政学,治安学,家政学
+s3_performance,combo28,en,Public Order Studies,Preschool Education,治安学,学前教育
+s3_performance,combo28,zh,治安学,学前教育,治安学,学前教育
+s3_performance,combo29,en,Public Order Studies,Secretarial Studies,治安学,秘书学
+s3_performance,combo29,zh,治安学,秘书学,治安学,秘书学
+s3_performance,combo30,en,Public Order Studies,Nursing,治安学,护理学
+s3_performance,combo30,zh,治安学,护理学,治安学,护理学
+s3_performance,combo31,en,Fire Command,Chinese Language and Literature,消防指挥,汉语言文学
+s3_performance,combo31,zh,消防指挥,汉语言文学,消防指挥,汉语言文学
+s3_performance,combo32,en,Fire Command,Art History and Theory,消防指挥,艺术史论
+s3_performance,combo32,zh,消防指挥,艺术史论,消防指挥,艺术史论
+s3_performance,combo33,en,Fire Command,Home Economics,消防指挥,家政学
+s3_performance,combo33,zh,消防指挥,家政学,消防指挥,家政学
+s3_performance,combo34,en,Fire Command,Preschool Education,消防指挥,学前教育
+s3_performance,combo34,zh,消防指挥,学前教育,消防指挥,学前教育
+s3_performance,combo35,en,Fire Command,Secretarial Studies,消防指挥,秘书学
+s3_performance,combo35,zh,消防指挥,秘书学,消防指挥,秘书学
+s3_performance,combo36,en,Fire Command,Nursing,消防指挥,护理学
+s3_performance,combo36,zh,消防指挥,护理学,消防指挥,护理学
+s4_presentation,combo01,en,Mathematics and Applied Mathematics,Chinese Language and Literature,数学与应用数学,汉语言文学
+s4_presentation,combo01,zh,数学与应用数学,汉语言文学,数学与应用数学,汉语言文学
+s4_presentation,combo02,en,Mathematics and Applied Mathematics,Art History and Theory,数学与应用数学,艺术史论
+s4_presentation,combo02,zh,数学与应用数学,艺术史论,数学与应用数学,艺术史论
+s4_presentation,combo03,en,Mathematics and Applied Mathematics,Home Economics,数学与应用数学,家政学
+s4_presentation,combo03,zh,数学与应用数学,家政学,数学与应用数学,家政学
+s4_presentation,combo04,en,Mathematics and Applied Mathematics,Preschool Education,数学与应用数学,学前教育
+s4_presentation,combo04,zh,数学与应用数学,学前教育,数学与应用数学,学前教育
+s4_presentation,combo05,en,Mathematics and Applied Mathematics,Secretarial Studies,数学与应用数学,秘书学
+s4_presentation,combo05,zh,数学与应用数学,秘书学,数学与应用数学,秘书学
+s4_presentation,combo06,en,Mathematics and Applied Mathematics,Nursing,数学与应用数学,护理学
+s4_presentation,combo06,zh,数学与应用数学,护理学,数学与应用数学,护理学
+s4_presentation,combo07,en,Physics,Chinese Language and Literature,物理学,汉语言文学
+s4_presentation,combo07,zh,物理学,汉语言文学,物理学,汉语言文学
+s4_presentation,combo08,en,Physics,Art History and Theory,物理学,艺术史论
+s4_presentation,combo08,zh,物理学,艺术史论,物理学,艺术史论
+s4_presentation,combo09,en,Physics,Home Economics,物理学,家政学
+s4_presentation,combo09,zh,物理学,家政学,物理学,家政学
+s4_presentation,combo10,en,Physics,Preschool Education,物理学,学前教育
+s4_presentation,combo10,zh,物理学,学前教育,物理学,学前教育
+s4_presentation,combo11,en,Physics,Secretarial Studies,物理学,秘书学
+s4_presentation,combo11,zh,物理学,秘书学,物理学,秘书学
+s4_presentation,combo12,en,Physics,Nursing,物理学,护理学
+s4_presentation,combo12,zh,物理学,护理学,物理学,护理学
+s4_presentation,combo13,en,Mechanical Engineering,Chinese Language and Literature,机械工程,汉语言文学
+s4_presentation,combo13,zh,机械工程,汉语言文学,机械工程,汉语言文学
+s4_presentation,combo14,en,Mechanical Engineering,Art History and Theory,机械工程,艺术史论
+s4_presentation,combo14,zh,机械工程,艺术史论,机械工程,艺术史论
+s4_presentation,combo15,en,Mechanical Engineering,Home Economics,机械工程,家政学
+s4_presentation,combo15,zh,机械工程,家政学,机械工程,家政学
+s4_presentation,combo16,en,Mechanical Engineering,Preschool Education,机械工程,学前教育
+s4_presentation,combo16,zh,机械工程,学前教育,机械工程,学前教育
+s4_presentation,combo17,en,Mechanical Engineering,Secretarial Studies,机械工程,秘书学
+s4_presentation,combo17,zh,机械工程,秘书学,机械工程,秘书学
+s4_presentation,combo18,en,Mechanical Engineering,Nursing,机械工程,护理学
+s4_presentation,combo18,zh,机械工程,护理学,机械工程,护理学
+s4_presentation,combo19,en,Computer Science and Technology,Chinese Language and Literature,计算机科学与技术,汉语言文学
+s4_presentation,combo19,zh,计算机科学与技术,汉语言文学,计算机科学与技术,汉语言文学
+s4_presentation,combo20,en,Computer Science and Technology,Art History and Theory,计算机科学与技术,艺术史论
+s4_presentation,combo20,zh,计算机科学与技术,艺术史论,计算机科学与技术,艺术史论
+s4_presentation,combo21,en,Computer Science and Technology,Home Economics,计算机科学与技术,家政学
+s4_presentation,combo21,zh,计算机科学与技术,家政学,计算机科学与技术,家政学
+s4_presentation,combo22,en,Computer Science and Technology,Preschool Education,计算机科学与技术,学前教育
+s4_presentation,combo22,zh,计算机科学与技术,学前教育,计算机科学与技术,学前教育
+s4_presentation,combo23,en,Computer Science and Technology,Secretarial Studies,计算机科学与技术,秘书学
+s4_presentation,combo23,zh,计算机科学与技术,秘书学,计算机科学与技术,秘书学
+s4_presentation,combo24,en,Computer Science and Technology,Nursing,计算机科学与技术,护理学
+s4_presentation,combo24,zh,计算机科学与技术,护理学,计算机科学与技术,护理学
+s4_presentation,combo25,en,Public Order Studies,Chinese Language and Literature,治安学,汉语言文学
+s4_presentation,combo25,zh,治安学,汉语言文学,治安学,汉语言文学
+s4_presentation,combo26,en,Public Order Studies,Art History and Theory,治安学,艺术史论
+s4_presentation,combo26,zh,治安学,艺术史论,治安学,艺术史论
+s4_presentation,combo27,en,Public Order Studies,Home Economics,治安学,家政学
+s4_presentation,combo27,zh,治安学,家政学,治安学,家政学
+s4_presentation,combo28,en,Public Order Studies,Preschool Education,治安学,学前教育
+s4_presentation,combo28,zh,治安学,学前教育,治安学,学前教育
+s4_presentation,combo29,en,Public Order Studies,Secretarial Studies,治安学,秘书学
+s4_presentation,combo29,zh,治安学,秘书学,治安学,秘书学
+s4_presentation,combo30,en,Public Order Studies,Nursing,治安学,护理学
+s4_presentation,combo30,zh,治安学,护理学,治安学,护理学
+s4_presentation,combo31,en,Fire Command,Chinese Language and Literature,消防指挥,汉语言文学
+s4_presentation,combo31,zh,消防指挥,汉语言文学,消防指挥,汉语言文学
+s4_presentation,combo32,en,Fire Command,Art History and Theory,消防指挥,艺术史论
+s4_presentation,combo32,zh,消防指挥,艺术史论,消防指挥,艺术史论
+s4_presentation,combo33,en,Fire Command,Home Economics,消防指挥,家政学
+s4_presentation,combo33,zh,消防指挥,家政学,消防指挥,家政学
+s4_presentation,combo34,en,Fire Command,Preschool Education,消防指挥,学前教育
+s4_presentation,combo34,zh,消防指挥,学前教育,消防指挥,学前教育
+s4_presentation,combo35,en,Fire Command,Secretarial Studies,消防指挥,秘书学
+s4_presentation,combo35,zh,消防指挥,秘书学,消防指挥,秘书学
+s4_presentation,combo36,en,Fire Command,Nursing,消防指挥,护理学
+s4_presentation,combo36,zh,消防指挥,护理学,消防指挥,护理学
+s5_competition,combo01,en,Logical Reasoning,Language Expression,逻辑推理,语言表达
+s5_competition,combo01,zh,逻辑推理,语言表达,逻辑推理,语言表达
+s5_competition,combo02,en,Logical Reasoning,Rote Memory,逻辑推理,背诵记忆
+s5_competition,combo02,zh,逻辑推理,背诵记忆,逻辑推理,背诵记忆
+s5_competition,combo03,en,Logical Reasoning,Aesthetic Judgment,逻辑推理,审美判断
+s5_competition,combo03,zh,逻辑推理,审美判断,逻辑推理,审美判断
+s5_competition,combo04,en,Spatial Imagination,Language Expression,空间想象,语言表达
+s5_competition,combo04,zh,空间想象,语言表达,空间想象,语言表达
+s5_competition,combo05,en,Spatial Imagination,Rote Memory,空间想象,背诵记忆
+s5_competition,combo05,zh,空间想象,背诵记忆,空间想象,背诵记忆
+s5_competition,combo06,en,Spatial Imagination,Aesthetic Judgment,空间想象,审美判断
+s5_competition,combo06,zh,空间想象,审美判断,空间想象,审美判断
+s5_competition,combo07,en,Statistical Calculation,Language Expression,统计运算,语言表达
+s5_competition,combo07,zh,统计运算,语言表达,统计运算,语言表达
+s5_competition,combo08,en,Statistical Calculation,Rote Memory,统计运算,背诵记忆
+s5_competition,combo08,zh,统计运算,背诵记忆,统计运算,背诵记忆
+s5_competition,combo09,en,Statistical Calculation,Aesthetic Judgment,统计运算,审美判断
+s5_competition,combo09,zh,统计运算,审美判断,统计运算,审美判断
+s6_research,combo01,en,Data Analysis and Modeling,Literature Review and Discussion,数据分析与建模,理论综述与讨论
+s6_research,combo01,zh,数据分析与建模,理论综述与讨论,数据分析与建模,理论综述与讨论
+s7_thesis,combo01,en,Big Data Management and Applications,Library Development,大数据管理与应用,图书馆发展
+s7_thesis,combo01,zh,大数据管理与应用,图书馆发展,大数据管理与应用,图书馆发展
+s8_grad_application,combo01,en,Computational Sociology,Sociology Theory,计算社会学,社会学理论
+s8_grad_application,combo01,zh,计算社会学,社会学理论,计算社会学,社会学理论
+s8_grad_application,combo02,en,Computational Political Science,Political Science Theory,计算政治学,政治学理论
+s8_grad_application,combo02,zh,计算政治学,政治学理论,计算政治学,政治学理论
+s8_grad_application,combo03,en,Computational Communication Studies,Communication Studies Theory,计算传播学,传播学理论
+s8_grad_application,combo03,zh,计算传播学,传播学理论,计算传播学,传播学理论
+s8_grad_application,combo04,en,Computational Psychology,Psychology Theory,计算心理学,心理学理论
+s8_grad_application,combo04,zh,计算心理学,心理学理论,计算心理学,心理学理论
+s8_grad_application,combo05,en,Computational Linguistics,Linguistics Theory,计算语言学,语言学理论
+s8_grad_application,combo05,zh,计算语言学,语言学理论,计算语言学,语言学理论
